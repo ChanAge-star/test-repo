@@ -72,7 +72,8 @@ main {
     padding: 20px;
     border-radius: 10px;
     margin-top: 20px;
-    box-shadow: 0px 4px 8px rgba,rgba(0, 0, 0, 0.1);
+box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+
 }
 
 .portfolio h2 {
